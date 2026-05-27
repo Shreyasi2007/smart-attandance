@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>Smart Attendance System</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Smart Attendance System</h1>
+      <p>Attendance Management Dashboard</p>
+    </div>
+
+    <div class="content">
+
+      <div class="form-section">
+
+        <div class="input-box">
+          <label>Student Name</label>
+          <input type="text" id="name" placeholder="Enter student name">
+        </div>
+
+        <div class="input-box">
+          <label>Roll Number</label>
+          <input type="text" id="roll" placeholder="Enter roll number">
+        </div>
+
+        <div class="input-box">
+          <label>Date</label>
+          <input type="date" id="date">
+        </div>
+
+        <div class="input-box">
+          <label>Status</label>
+
+          <select id="status">
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+          </select>
+        </div>
+
+      </div>
+
+      <button class="btn" onclick="addAttendance()">
+        Add Attendance
+      </button>
+
+      <div class="table-container">
+
+        <table id="attendanceTable">
+
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Roll No.</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+    <div class="footer">
+      Smart Attendance System
+    </div>
+
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
